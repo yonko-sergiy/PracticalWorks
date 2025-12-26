@@ -1,0 +1,5 @@
+Order details:
+Laptop - 25000.000000 UAH
+Mouse - 800.000000 UAH
+Keyboard - 1200.000000 UAH
+Total: 27000.000000 UAH
