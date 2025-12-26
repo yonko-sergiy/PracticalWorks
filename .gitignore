@@ -1,0 +1,8 @@
+*.o
+*.d
+file.*
+
+pw1/order_app
+pw2/PaymentApp
+pw3/ReportApp
+pw4/DeliveryApp
